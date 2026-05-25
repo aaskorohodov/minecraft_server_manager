@@ -116,5 +116,5 @@ if __name__ == '__main__':
     from unittest.mock import Mock
 
     manager = ToxicityManager(server_comm=Mock())
-    text = 'тупой ты убью'
+    text = 'Я ей не верю. Она сказала, что зачарует мой трезубец, а в итоге заб рала силой'
     manager.check_text(text, 'user_name')
