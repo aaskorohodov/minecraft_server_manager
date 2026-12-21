@@ -51,6 +51,7 @@ class PathsSettings(BaseSettings):
     BACKUP_DIR: str       = ''
     START_BAT:  str       = ''
     SERVER_JAR: str       = ''
+    JAVA:       str       = ''
     DB:         str       = 'my_shiny.db'
     MESSAGES:   str       = ''
     USERS_DATA: str       = ''

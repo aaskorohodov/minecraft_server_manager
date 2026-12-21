@@ -142,7 +142,7 @@ class MinecraftServerManager:
             self._server_proc = subprocess.Popen([settings.paths.START_BAT], **common_params)
         else:
             java_bin = getattr(settings.paths, "JAVA_PATH",
-                               None) or r"C:\Program Files\Eclipse Adoptium\jdk-25.0.5.10002-hotspot\bin\java.exe"
+                               None) or settings.paths.JAVA
             logger.info(f"Using Java binary: {java_bin}")
 
             self._server_proc = subprocess.Popen(
